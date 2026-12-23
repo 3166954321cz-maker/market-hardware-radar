@@ -53,7 +53,7 @@ def fetch_quotes():
                 change = number(fields[32])
                 if not fields[1] or price is None or price <= 0 or change is None:
                     continue
-                amount_wan = number(fields[7])
+                amount_wan = number(fields[57] if len(fields) > 57 and fields[57].strip() else fields[37])
                 quotes[code] = {
                     "code": code,
                     "name": fields[1],
