@@ -35,5 +35,6 @@ jobs:
             echo "No market data changes."
           else
             git commit -m "data: update A-share market snapshot"
+            git pull --rebase origin main
             git push
           fi
