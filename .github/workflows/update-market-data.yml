@@ -6,7 +6,7 @@ on:
       - 'scripts/fetch_a_share.py'
   workflow_dispatch:
   schedule:
-    # Beijing time 09:30–14:30, weekdays (UTC 01:30–06:30).
+    # Tencent quote snapshot; Beijing time 09:30–14:30, weekdays (UTC 01:30–06:30).
     - cron: "30 1-6 * * 1-5"
 permissions:
   contents: write
