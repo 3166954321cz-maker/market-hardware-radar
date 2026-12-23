@@ -1,0 +1,7 @@
+{
+  "as_of": null,
+  "source": "等待首次自动采集",
+  "data_type": "pending",
+  "stocks": [],
+  "note": "尚未取得行情数据。请运行 Update A-share market data 工作流。"
+}
