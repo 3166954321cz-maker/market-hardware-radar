@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install data collector
-        run: python -m pip install --upgrade pip akshare
+        run: python -m pip install --upgrade pip requests
       - name: Fetch A-share snapshot
         run: python scripts/fetch_a_share.py
       - name: Commit updated market data
