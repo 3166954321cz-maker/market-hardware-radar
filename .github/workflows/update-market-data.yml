@@ -1,5 +1,9 @@
 name: Update A-share market data
 on:
+  push:
+    paths:
+      - '.github/workflows/update-market-data.yml'
+      - 'scripts/fetch_a_share.py'
   workflow_dispatch:
   schedule:
     # Beijing time 09:30–14:30, weekdays (UTC 01:30–06:30).
