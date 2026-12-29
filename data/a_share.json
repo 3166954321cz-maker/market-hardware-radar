@@ -1,49 +1,49 @@
 {
-  "as_of": "2026-12-29T03:22:01.511561+00:00",
+  "as_of": "2026-12-29T05:24:32.693138+00:00",
   "source": "腾讯财经公开行情接口（qt.gtimg.cn）",
   "data_type": "third_party_market_snapshot",
   "stocks": [
     {
       "code": "600519",
       "name": "贵州茅台",
-      "price": 1527.11,
-      "change_pct": -0.06,
-      "turnover_yuan": 1900959338.0
+      "price": 1533.85,
+      "change_pct": 0.38,
+      "turnover_yuan": 2313564771.0
     },
     {
       "code": "300750",
       "name": "宁德时代",
-      "price": 206.84,
-      "change_pct": -0.98,
-      "turnover_yuan": 4392840188.0
+      "price": 207.48,
+      "change_pct": -0.67,
+      "turnover_yuan": 4853056468.0
     },
     {
       "code": "300308",
       "name": "中际旭创",
-      "price": 386.45,
-      "change_pct": 4.72,
-      "turnover_yuan": 9800077334.0
+      "price": 379.3,
+      "change_pct": 2.79,
+      "turnover_yuan": 11225181155.0
     },
     {
       "code": "002594",
       "name": "比亚迪",
-      "price": 73.69,
-      "change_pct": 0.46,
-      "turnover_yuan": 751255975.9999999
+      "price": 73.77,
+      "change_pct": 0.57,
+      "turnover_yuan": 849798029.0
     },
     {
       "code": "688041",
       "name": "海光信息",
-      "price": 187.36,
-      "change_pct": 6.39,
-      "turnover_yuan": 2075769907.0
+      "price": 184.6,
+      "change_pct": 4.82,
+      "turnover_yuan": 2859523345.0
     },
     {
       "code": "688981",
       "name": "中芯国际",
-      "price": 110.2,
-      "change_pct": 0.59,
-      "turnover_yuan": 1574895605.0
+      "price": 108.63,
+      "change_pct": -0.84,
+      "turnover_yuan": 1946530566.9999998
     }
   ],
   "note": "第三方公开行情快照；可能延迟、停牌或因上游接口限制而无法更新，不构成投资建议。"
